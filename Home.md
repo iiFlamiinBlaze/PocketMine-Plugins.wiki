@@ -5,4 +5,4 @@
 
 ## Wiki Pages:
 * [AdvancedFly](https://github.com/iiFlamiinBlaze/PocketMine-Plugins/wiki/AdvancedFly)
-* Selector Wiki Coming Soon
+* [AdvancedFeed](https://github.com/iiFlamiinBlaze/PocketMine-Plugins/wiki/AdvancedFeed)
